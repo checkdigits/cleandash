@@ -1,0 +1,41 @@
+<!-- 
+######################################
+     partials/header
+######################################
+-->
+
+<header class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="display-4 fw-bold">Dashboard</h1>
+    
+    <div class="d-flex align-items-center gap-4">
+        <!-- Search Bar -->
+        <div class="position-relative">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input type="text" placeholder="Search here" class="form-control search-input">
+        </div>
+        
+        <!-- User Profile -->
+        <div class="d-flex align-items-center gap-3">
+            <div class="text-center">
+                <div class="fw-semibold">@userrecord.UserName</div>
+                <div class="user-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    @userrecord.JobTitle
+                </div>
+            </div>
+            <img src="profilepic.jpg" alt="Profile" class="profile-img">
+        </div>
+    </div>
+</header>
+
+<!-- 
+######################################
+     end partials/header
+######################################
+-->

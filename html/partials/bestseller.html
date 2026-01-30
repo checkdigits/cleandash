@@ -1,0 +1,42 @@
+<!-- 
+######################################
+     partials/bestseller
+######################################
+-->
+
+<!-- Bestselling Product -->
+<div class="card card-custom mb-4">
+<div class="card-body p-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="h3 fw-bold mb-0">Bestselling Product</h2>
+        <div class="d-flex align-items-center gap-2">
+            <span class="text-muted">Sort by</span>
+            <select class="form-select form-select-sm" style="width: auto;">
+                <option>This Month</option>
+                <option>Amount Desc</option>
+                <option>Amount Asc</option>
+            </select>
+        </div>
+    </div>
+    
+    <!-- Chart Placeholder -->
+    <div class="bg-light rounded p-3 d-flex align-items-center justify-content-center">
+        <img src="bestseller.jpg" alt="Bestselling Product Chart" class="img-fluid" style="max-height: 100%; object-fit: contain;">
+    </div>
+    
+    <!-- Legend -->
+    <div class="d-flex justify-content-center gap-4 mt-4">
+    @ForEach(var visual in bestsellervisuals.visuals) {
+        <div class="d-flex align-items-center gap-2">
+            <span class="legend-dot" style="background-color: @visual.WebColor;"></span>
+            <span class="h5">@visual.title</span>
+        </div>
+    }
+    </div>
+</div>
+
+<!-- 
+######################################
+     end partials/bestseller
+######################################
+-->

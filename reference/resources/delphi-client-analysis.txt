@@ -1,0 +1,255 @@
+unit ClientAnalysisUnit;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, Vcl.Graphics, System.Types, System.Math;
+
+type
+  TClientAnalysisChart = class
+  private
+    FBitmap: TBitmap;
+    FWidth: Integer;
+    FHeight: Integer;
+    FFemaleCount: Integer;
+    FMaleCount: Integer;
+    FFemaleColor: TColor;
+    FMaleColor: TColor;
+    FTitle: string;
+    
+    procedure DrawBackground;
+    procedure DrawTitle;
+    procedure DrawFemaleIcon(X, Y, Size: Integer; AColor: TColor);
+    procedure DrawMaleIcon(X, Y, Size: Integer; AColor: TColor);
+    procedure DrawIcons;
+    procedure DrawLegend;
+  public
+    constructor Create(AWidth, AHeight: Integer);
+    destructor Destroy; override;
+    
+    procedure SetClientCounts(AFemaleCount, AMaleCount: Integer);
+    procedure Generate;
+    
+    property Bitmap: TBitmap read FBitmap;
+    property Title: string read FTitle write FTitle;
+    property FemaleColor: TColor read FFemaleColor write FFemaleColor;
+    property MaleColor: TColor read FMaleColor write FMaleColor;
+  end;
+
+implementation
+
+{ TClientAnalysisChart }
+
+constructor TClientAnalysisChart.Create(AWidth, AHeight: Integer);
+begin
+  inherited Create;
+  FBitmap := TBitmap.Create;
+  FWidth := AWidth;
+  FHeight := AHeight;
+  FBitmap.Width := FWidth;
+  FBitmap.Height := FHeight;
+  
+  FTitle := 'Client Analysis';
+  FFemaleCount := 6;
+  FMaleCount := 3;
+  FFemaleColor := RGB(139, 149, 114); // Olive/sage green
+  FMaleColor := RGB(44, 62, 80);      // Dark blue-gray
+end;
+
+destructor TClientAnalysisChart.Destroy;
+begin
+  FBitmap.Free;
+  inherited;
+end;
+
+procedure TClientAnalysisChart.SetClientCounts(AFemaleCount, AMaleCount: Integer);
+begin
+  FFemaleCount := AFemaleCount;
+  FMaleCount := AMaleCount;
+end;
+
+procedure TClientAnalysisChart.DrawBackground;
+begin
+  FBitmap.Canvas.Brush.Color := clWhite;
+  FBitmap.Canvas.Brush.Style := bsSolid;
+  FBitmap.Canvas.FillRect(Rect(0, 0, FWidth, FHeight));
+end;
+
+procedure TClientAnalysisChart.DrawTitle;
+begin
+  FBitmap.Canvas.Font.Name := 'Segoe UI';
+  FBitmap.Canvas.Font.Size := 22;
+  FBitmap.Canvas.Font.Style := [fsBold];
+  FBitmap.Canvas.Font.Color := RGB(44, 62, 80);
+  FBitmap.Canvas.Brush.Style := bsClear;
+  FBitmap.Canvas.TextOut(10, 20, FTitle);
+end;
+
+procedure TClientAnalysisChart.DrawFemaleIcon(X, Y, Size: Integer; AColor: TColor);
+var
+  HeadRadius: Integer;
+  BodyTop, BodyBottom: Integer;
+  ShoulderWidth, SkirtWidth: Integer;
+  Points: array[0..4] of TPoint;
+begin
+  FBitmap.Canvas.Brush.Color := AColor;
+  FBitmap.Canvas.Pen.Color := AColor;
+  FBitmap.Canvas.Brush.Style := bsSolid;
+  FBitmap.Canvas.Pen.Width := 1;
+  
+  HeadRadius := Round(Size * 0.15);
+  
+  // Draw head (circle)
+  FBitmap.Canvas.Ellipse(
+    X + Size div 2 - HeadRadius,
+    Y,
+    X + Size div 2 + HeadRadius,
+    Y + HeadRadius * 2
+  );
+  
+  // Body measurements
+  BodyTop := Y + Round(HeadRadius * 2.3);
+  BodyBottom := Y + Size;
+  ShoulderWidth := Round(Size * 0.25);
+  SkirtWidth := Round(Size * 0.45);
+  
+  // Draw dress/skirt shape (trapezoid)
+  Points[0] := Point(X + Size div 2 - ShoulderWidth, BodyTop);
+  Points[1] := Point(X + Size div 2 + ShoulderWidth, BodyTop);
+  Points[2] := Point(X + Size div 2 + SkirtWidth, BodyBottom);
+  Points[3] := Point(X + Size div 2 - SkirtWidth, BodyBottom);
+  Points[4] := Points[0];
+  
+  FBitmap.Canvas.Polygon(Slice(Points, 5));
+end;
+
+procedure TClientAnalysisChart.DrawMaleIcon(X, Y, Size: Integer; AColor: TColor);
+var
+  HeadRadius: Integer;
+  NeckY, ShoulderY, WaistY, BottomY: Integer;
+  ShoulderWidth, BodyWidth, LegWidth: Integer;
+  LegGap: Integer;
+begin
+  FBitmap.Canvas.Brush.Color := AColor;
+  FBitmap.Canvas.Pen.Color := AColor;
+  FBitmap.Canvas.Brush.Style := bsSolid;
+  FBitmap.Canvas.Pen.Width := 1;
+  
+  HeadRadius := Round(Size * 0.15);
+  
+  // Draw head (circle)
+  FBitmap.Canvas.Ellipse(
+    X + Size div 2 - HeadRadius,
+    Y,
+    X + Size div 2 + HeadRadius,
+    Y + HeadRadius * 2
+  );
+  
+  // Body measurements
+  NeckY := Y + Round(HeadRadius * 2.2);
+  ShoulderY := NeckY + Round(Size * 0.05);
+  WaistY := Y + Round(Size * 0.55);
+  BottomY := Y + Size;
+  
+  ShoulderWidth := Round(Size * 0.35);
+  BodyWidth := Round(Size * 0.28);
+  LegWidth := Round(Size * 0.18);
+  LegGap := Round(Size * 0.08);
+  
+  // Draw torso (trapezoid)
+  FBitmap.Canvas.Polygon([
+    Point(X + Size div 2 - ShoulderWidth, ShoulderY),
+    Point(X + Size div 2 + ShoulderWidth, ShoulderY),
+    Point(X + Size div 2 + BodyWidth, WaistY),
+    Point(X + Size div 2 - BodyWidth, WaistY)
+  ]);
+  
+  // Draw left leg
+  FBitmap.Canvas.Rectangle(
+    X + Size div 2 - LegWidth - LegGap div 2,
+    WaistY,
+    X + Size div 2 - LegGap div 2,
+    BottomY
+  );
+  
+  // Draw right leg
+  FBitmap.Canvas.Rectangle(
+    X + Size div 2 + LegGap div 2,
+    WaistY,
+    X + Size div 2 + LegWidth + LegGap div 2,
+    BottomY
+  );
+end;
+
+procedure TClientAnalysisChart.DrawIcons;
+var
+  I: Integer;
+  IconSize: Integer;
+  IconSpacing: Integer;
+  StartX, StartY: Integer;
+  CurrentX: Integer;
+  TotalIcons: Integer;
+begin
+  IconSize := 45;
+  IconSpacing := 55;
+  StartY := 110;
+  
+  TotalIcons := FFemaleCount + FMaleCount;
+  StartX := (FWidth - (TotalIcons * IconSpacing)) div 2 + IconSpacing div 2;
+  
+  CurrentX := StartX;
+  
+  // Draw female icons
+  for I := 0 to FFemaleCount - 1 do
+  begin
+    DrawFemaleIcon(CurrentX - IconSize div 2, StartY, IconSize, FFemaleColor);
+    CurrentX := CurrentX + IconSpacing;
+  end;
+  
+  // Draw male icons
+  for I := 0 to FMaleCount - 1 do
+  begin
+    DrawMaleIcon(CurrentX - IconSize div 2, StartY, IconSize, FMaleColor);
+    CurrentX := CurrentX + IconSpacing;
+  end;
+end;
+
+procedure TClientAnalysisChart.DrawLegend;
+var
+  LegendY: Integer;
+  IconSize: Integer;
+  FemaleX, MaleX: Integer;
+  TextOffset: Integer;
+begin
+  LegendY := 220;
+  IconSize := 30;
+  TextOffset := 40;
+  
+  // Calculate positions for centered legend
+  FemaleX := FWidth div 2 - 130;
+  MaleX := FWidth div 2 + 30;
+  
+  // Draw female legend
+  DrawFemaleIcon(FemaleX, LegendY, IconSize, FFemaleColor);
+  
+  FBitmap.Canvas.Font.Name := 'Segoe UI';
+  FBitmap.Canvas.Font.Size := 11;
+  FBitmap.Canvas.Font.Style := [];
+  FBitmap.Canvas.Font.Color := RGB(60, 60, 60);
+  FBitmap.Canvas.Brush.Style := bsClear;
+  FBitmap.Canvas.TextOut(FemaleX + TextOffset, LegendY + 8, 'Female Clients');
+  
+  // Draw male legend
+  DrawMaleIcon(MaleX, LegendY, IconSize, FMaleColor);
+  FBitmap.Canvas.TextOut(MaleX + TextOffset, LegendY + 8, 'Male Clients');
+end;
+
+procedure TClientAnalysisChart.Generate;
+begin
+  DrawBackground;
+  DrawTitle;
+  DrawIcons;
+  DrawLegend;
+end;
+
+end.

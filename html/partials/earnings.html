@@ -1,0 +1,91 @@
+<!-- 
+######################################
+     partials/earnings 
+######################################
+-->
+
+<div class="card-body p-4">
+  <div class="space-y-6">
+		<!-- Earnings Overview Header -->
+	  <div class="d-flex justify-content-between align-items-center mb-4">
+		  <h2 class="text-2xl font-bold text-gray-900 p-4">Earnings Overview</h2>
+		  <button class="btn btn-link text-success text-decoration-none">See Details</button>
+	  </div>
+		
+	  <!-- Total Earnings Card -->
+	  <div class="earnings-card rounded-xl p-6 text-white relative">
+	    <div class="relative z-10">
+	      <div class="flex items-start justify-between mb-4">
+		      <h3 class="text-lg font-semibold text-green-100">Total Earnings</h3>
+		    </div>
+		    <div class="mb-4">
+		      <div class="flex items-baseline gap-1">
+		        <span class="fs-1 fw-bold">@earnings.currency</span>
+		        <span class="fs-1 fw-bold">@earnings.total</span>
+		      </div>
+		    </div>
+		    <div class="flex items-center gap-2 mb-2">
+		      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+		        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+		      </svg>
+		      <span class="fs-5 fw-bold">From All Product Categories</span>
+		    </div>
+		    <p class="fs-6 fw-light text-green-100">The total earnings figure is an aggregate of all product categories sold this month.</p>
+		  </div>
+		</div>
+	</div>
+		  
+	 <!-- Fashion Items Card -->                    
+	 <div class="card card-custom mt-4">
+	    <div class="space-y-6">
+	      <div class="bg-gray-100 rounded-xl p-4">
+	    	  <BR />
+	        <div class="flex items-start justify-between mb-4">
+	          <h3 class="text-sm text-black-50">Earnings of Fashion Items</h3>
+	      </div>
+	      <div class="mb-4">
+	        <div class="flex items-baseline gap-1">
+	          <span class="fs-1 fw-bold text-gray-700">@earnings.currency</span>
+	            <span class="fs-1 fw-bold text-green-700">@earnings.fashion</span>
+	        </div>
+	      </div>
+	      <div class="flex items-center gap-2 mb-2">
+	        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" class="text-gray-700">
+	          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+	        </svg>
+	        <span class="fs-5 fw-bold text-gray-900">From Clothing and Accessories</span>
+	      </div>
+	      <p class="fs-6 fw-light text-gray-600">Reflecting solid customer demand.</p>
+	      </div>
+	    </div>
+    </div>
+    
+	  <!-- Beauty Products Card -->
+    <div class="card card-custom mt-4">
+	    <div class="bg-gray-100 rounded-xl p-4">
+	      <div class="flex items-start justify-between mb-4">
+	        <h3 class="text-sm text-black-50">Earnings of Beauty Products</h3>
+	      </div>
+	    <div class="mb-4">
+	      <div class="flex items-baseline gap-1">
+	        <span class="fs-1 fw-bold text-gray-700">@earnings.currency</span>
+	          <span class="fs-1 fw-bold text-green-700">@earnings.beauty</span>
+	      </div>
+	    </div>
+	    <div class="flex items-center gap-2 mb-2">
+	      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" class="text-gray-700">
+	          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+	      </svg>
+	      <span class="fs-5 fw-bold text-gray-900">From Cosmetics and Skincare</span>
+	    </div>
+	    <p class="fs-6 fw-light text-gray-600">Proving the value of quality and care.</p>
+	  </div>
+	</div>
+	
+</div>
+
+<!-- 
+######################################
+     end partials/earnings 
+######################################
+-->

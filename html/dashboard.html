@@ -1,0 +1,38 @@
+<!-- 
+######################################
+     main dashboard template 
+######################################
+-->
+
+
+@LayoutPage layouts/baseLayout
+<main>
+<div class="d-flex">
+  @Import partials/navbar
+    
+  <!-- Main Content -->
+  <main class="main-content flex-grow-1">
+    @import partials/header
+        	
+    <!-- Dynamic Content Area -->
+    <div id="main-content">
+      <!-- Dashboard Content (Default) -->
+      <div class="row g-4">
+        <!-- Left Column - Charts -->
+        <div class="col-md-6">
+          @import partials/bestseller
+          @import partials/clientanalysis
+        </div>
+      </div>
+        <!-- Right Column - Earnings -->
+        <div class="col-md-4 earnings-rhcol">
+          @Import partials/earnings
+        </div>
+    </div>
+  </main>
+     		
+<!-- 
+######################################
+     end main dashboard template 
+######################################
+-->

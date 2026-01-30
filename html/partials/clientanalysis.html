@@ -1,0 +1,74 @@
+<!-- 
+######################################
+     partials/clientanalysis
+######################################
+-->
+
+
+<!-- Client Analysis -->
+<div class="card card-custom">
+    <div class="card-body p-3">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="h3 fw-bold mb-0">Client Analysis</h2>
+            <button class="btn btn-link text-success text-decoration-none">Read More</button>
+        </div>
+        
+        <div class="row g-4 align-items-center">
+            <!-- Icon Chart -->
+            <div class="col-md-6">
+                <div class="d-flex flex-column align-items-center justify-content-center h-100">
+                	<!-- Icons -->
+                    <div class="client-icons d-flex align-items-end gap-1 mb-4">
+                	      <img src="peoplechart.jpg" alt="people chart" class="img-fluid" style="max-height: 100%; object-fit: contain;">
+                    </div>                   
+                    <!-- Legend -->
+                    <div class="d-flex gap-4">
+                        	@ForEach(var visual in userbreakdownvisuals.visuals) {
+                          <div class="d-flex align-items-center gap-2">
+                            <span class="legend-dot" style="background-color: @visual.WebColor;"></span>
+                            <span class="h5">@visual.title</span>
+                           </div>
+													}
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Percentage Card -->
+            <div class="col-md-4">
+                <div class="earnings-card h-70">
+                	<div class="container">
+	                	<div class="row">
+	                	  <div class="col">
+	                    <div class="d-flex justify-content-center mb-4">
+	                        <div class="position-relative">
+	                            <svg width="160" height="160" viewBox="0 0 160 160">
+	                                <circle cx="80" cy="80" r="@userbreakdownvisuals.ActivePercentage" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="12"/>
+	                                <circle cx="80" cy="80" r="@userbreakdownvisuals.ActivePercentage" fill="none" stroke="#a5d6a7" stroke-width="12" stroke-dasharray="439.6" stroke-dashoffset="131.88" transform="rotate(-90 80 80)" stroke-linecap="round"/>
+	                            </svg>
+	                            <div class="position-absolute top-50 start-50 translate-middle">
+	                                <span class="display-5 fw-bold">@userbreakdownvisuals.ActivePercetageString</span>
+	                            </div>
+	                        </div>
+	                    </div>                   
+	                  </div>
+	                	  <div class="col">
+		                    <div class="text-center">
+		                        <div class="small text-white-50 mb-1">On average,</div>
+		                        <div class="fw-semibold mb-1">@userbreakdownvisuals.avg out of @userbreakdownvisuals.total</div>
+		                        <div class="small text-white-50 mb-3">clients are</div>
+		                        <div class="d-inline-block bg-white text-success px-4 py-1 rounded-pill fw-semibold">New</div>
+		                    </div>
+	                   	</div>
+	                  </div>                 
+                  </div>	 
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 
+######################################
+     end partials/clientanalysis
+######################################
+-->
