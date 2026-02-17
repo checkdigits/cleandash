@@ -1,0 +1,48 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{2B0F367E-960D-446A-81ED-2C58467D70A0}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="cleandash.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="cleandashserver.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Default.Personality/>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="cleandash">
+        <MSBuild Projects="cleandash.dproj"/>
+    </Target>
+    <Target Name="cleandash:Clean">
+        <MSBuild Projects="cleandash.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="cleandash:Make">
+        <MSBuild Projects="cleandash.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="cleandashserver">
+        <MSBuild Projects="cleandashserver.dproj"/>
+    </Target>
+    <Target Name="cleandashserver:Clean">
+        <MSBuild Projects="cleandashserver.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="cleandashserver:Make">
+        <MSBuild Projects="cleandashserver.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="cleandash;cleandashserver"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="cleandash:Clean;cleandashserver:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="cleandash:Make;cleandashserver:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

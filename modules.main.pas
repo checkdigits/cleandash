@@ -201,8 +201,7 @@ procedure TWebModule1.SetGraphVisuals;
 
   procedure AddVisual(AVisualSet: TGraphVisualsSet; AColor: TColor; ATitle: string; PValue: integer);
   begin
-    var LVisuals: TGraphVisuals;
-    LVisuals := TGraphVisuals.Create;
+    var LVisuals   := TGraphVisuals.Create;
     LVisuals.Color := AColor;
     LVisuals.Title := ATitle;
     LVisuals.Value := PValue;

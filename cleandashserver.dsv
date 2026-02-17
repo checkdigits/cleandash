@@ -1,11 +1,11 @@
 ﻿[ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXG1vZHVsZXMubWFpbi5wYXM=]
 Module=D:\embt\src\cleandash\modules.main.pas
-CursorX=12
-CursorY=197
-TopLine=177
+CursorX=72
+CursorY=86
+TopLine=86
 LeftCol=1
 Elisions=
-Bookmarks={0,174,34}{9,241,1}
+Bookmarks={0,174,34}{9,240,1}
 EditViewName=D:\embt\src\cleandash\modules.main.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGhlbHBlcnMuaW1hZ2VoYW5kbGVyLnBhcw==]
@@ -190,9 +190,9 @@ EditViewName=c:\program files (x86)\embarcadero\studio\37.0\source\Indy10\Protoc
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXG1vZHVsZXMuZ3JhcGhwcm9kdWNlci5wYXM=]
 Module=D:\embt\src\cleandash\modules.graphproducer.pas
-CursorX=1
-CursorY=1
-TopLine=1
+CursorX=31
+CursorY=67
+TopLine=57
 LeftCol=1
 Elisions=
 Bookmarks={0,114,1}{1,11,1}{9,177,1}
@@ -437,4 +437,44 @@ LeftCol=1
 Elisions=
 Bookmarks=
 EditViewName=D:\embt\src\cleandash\Utils.Logger.pas
+
+[ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGZvcm1zLm1haW5mb3JtLnBhcw==]
+Module=D:\embt\src\cleandash\forms.mainform.pas
+CursorX=1
+CursorY=1
+TopLine=1
+LeftCol=1
+Elisions=
+Bookmarks={0,225,15}
+EditViewName=D:\embt\src\cleandash\forms.mainform.pas
+
+[ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXG1vZHVsZXMuZ3JhcGhkYXRhcHJvdmlkZXIucGFz]
+Module=D:\embt\src\cleandash\modules.graphdataprovider.pas
+CursorX=1
+CursorY=7
+TopLine=1
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=D:\embt\src\cleandash\modules.graphdataprovider.pas
+[ClosedView_YzpccHJvZ3JhbSBmaWxlcyAoeDg2KVxlbWJhcmNhZGVyb1xzdHVkaW9cMzcuMFxTT1VSQ0VcUlRM
+XFNZU1xTeXN0ZW0ucGFz]
+Module=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.pas
+CursorX=10
+CursorY=2361
+TopLine=2341
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=
+
+[ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGNsZWFuZGFzaC5kcHI=]
+Module=D:\embt\src\cleandash\cleandash.dpr
+CursorX=96
+CursorY=10
+TopLine=1
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=D:\embt\src\cleandash\cleandash.dpr
 
