@@ -8,7 +8,7 @@
     <Transaction>2026/01/30 15:10:01.000.835,=D:\embt\src\cleandash\helpers.imagehandler.pas</Transaction>
     <Transaction>2026/01/30 15:11:44.000.037,D:\embt\src\cleandash\helpers.imagehandler.pas=</Transaction>
     <Transaction>2026/01/31 12:17:58.000.064,=D:\embt\src\cleandash\Unit1.pas</Transaction>
-    <Transaction>2026/01/31 12:18:38.000.259,D:\embt\src\cleandash\Unit1.pas=D:\embt\src\cleandash\modules.dataprovider.pas</Transaction>
-    <Transaction>2026/01/31 12:19:35.000.603,D:\embt\src\cleandash\modules.dataprovider.pas=D:\embt\src\cleandash\modules.graphdataprovider.pas</Transaction>
+    <Transaction>2026/01/31 12:18:38.000.259,D:\embt\src\cleandash\modules.dataprovider.pas=D:\embt\src\cleandash\Unit1.pas</Transaction>
+    <Transaction>2026/01/31 12:19:35.000.603,D:\embt\src\cleandash\modules.graphdataprovider.pas=D:\embt\src\cleandash\modules.dataprovider.pas</Transaction>
   </Transactions>
 </BorlandProject>

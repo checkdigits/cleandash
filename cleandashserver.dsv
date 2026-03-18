@@ -20,9 +20,9 @@ EditViewName=D:\embt\src\cleandash\helpers.imagehandler.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGNsZWFuZGFzaHNlcnZlci5kcHI=]
 Module=D:\embt\src\cleandash\cleandashserver.dpr
-CursorX=11
-CursorY=271
-TopLine=248
+CursorX=55
+CursorY=186
+TopLine=152
 LeftCol=1
 Elisions=
 Bookmarks=
@@ -440,8 +440,8 @@ EditViewName=D:\embt\src\cleandash\Utils.Logger.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGZvcm1zLm1haW5mb3JtLnBhcw==]
 Module=D:\embt\src\cleandash\forms.mainform.pas
-CursorX=1
-CursorY=1
+CursorX=72
+CursorY=9
 TopLine=1
 LeftCol=1
 Elisions=
@@ -470,11 +470,21 @@ EditViewName=
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGNsZWFuZGFzaC5kcHI=]
 Module=D:\embt\src\cleandash\cleandash.dpr
-CursorX=96
-CursorY=10
+CursorX=59
+CursorY=23
 TopLine=1
 LeftCol=1
 Elisions=
 Bookmarks=
 EditViewName=D:\embt\src\cleandash\cleandash.dpr
+[ClosedView_YzpccHJvZ3JhbSBmaWxlcyAoeDg2KVxlbWJhcmNhZGVyb1xzdHVkaW9cMzcuMFxTT1VSQ0VcUlRM
+XFNZU1xTeXN0ZW0ucGFz]
+Module=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.pas
+CursorX=32
+CursorY=22622
+TopLine=22578
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.pas
 

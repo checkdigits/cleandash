@@ -20,13 +20,13 @@ EditViewName=D:\embt\src\cleandash\modules.graphtypes.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXG1vZHVsZXMuZ3JhcGhwcm9kdWNlci5wYXM=]
 Module=D:\embt\src\cleandash\modules.graphproducer.pas
-CursorX=43
-CursorY=211
-TopLine=203
+CursorX=1
+CursorY=89
+TopLine=85
 LeftCol=1
 Elisions=
 Bookmarks={0,114,1}{1,11,1}{9,177,1}
-EditViewName=D:\embt\src\cleandash\modules.graphproducer.pas
+EditViewName=
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXG1vZHVsZXMubGluZWdyYXBoLnBhcw==]
 Module=D:\embt\src\cleandash\modules.linegraph.pas
@@ -50,12 +50,12 @@ EditViewName=D:\embt\src\cleandash\modules.clientanalysis.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGZvcm1zLm1haW5mb3JtLnBhcw==]
 Module=D:\embt\src\cleandash\forms.mainform.pas
-CursorX=23
-CursorY=222
-TopLine=209
+CursorX=41
+CursorY=226
+TopLine=207
 LeftCol=1
 Elisions=
-Bookmarks={0,230,1}
+Bookmarks=
 EditViewName=D:\embt\src\cleandash\forms.mainform.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGhlbHBlcnMuaW1hZ2VoYW5kbGVyLnBhcw==]
@@ -77,4 +77,14 @@ LeftCol=1
 Elisions=
 Bookmarks=
 EditViewName=D:\embt\src\cleandash\modules.graphdataprovider.pas
+
+[ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGNsZWFuZGFzaC5kcHI=]
+Module=D:\embt\src\cleandash\cleandash.dpr
+CursorX=43
+CursorY=17
+TopLine=1
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=
 
