@@ -1,13 +1,17 @@
 object MainForm: TMainForm
   Left = 0
   Top = 0
+  Margins.Left = 4
+  Margins.Top = 4
+  Margins.Right = 4
+  Margins.Bottom = 4
   Caption = 'Clean Dash'
-  ClientHeight = 992
-  ClientWidth = 1484
+  ClientHeight = 1240
+  ClientWidth = 1855
   Color = clWhite
   CustomTitleBar.Control = TitleBarPanel1
   CustomTitleBar.Enabled = True
-  CustomTitleBar.Height = 31
+  CustomTitleBar.Height = 38
   CustomTitleBar.ShowIcon = False
   CustomTitleBar.SystemColors = False
   CustomTitleBar.SystemButtons = False
@@ -25,21 +29,26 @@ object MainForm: TMainForm
   CustomTitleBar.ButtonInactiveBackgroundColor = clWhite
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
-  Font.Height = -12
+  Font.Height = -15
   Font.Name = 'Segoe UI'
   Font.Style = []
   GlassFrame.Enabled = True
-  GlassFrame.Top = 31
+  GlassFrame.Top = 38
   Position = poScreenCenter
   RoundedCorners = rcOn
   StyleElements = [seFont]
   OnCreate = FormCreate
-  TextHeight = 15
+  PixelsPerInch = 120
+  TextHeight = 20
   object MenuPanel: TRzPanel
     Left = 0
-    Top = 30
-    Width = 249
-    Height = 962
+    Top = 37
+    Width = 311
+    Height = 1203
+    Margins.Left = 4
+    Margins.Top = 4
+    Margins.Right = 4
+    Margins.Bottom = 4
     Align = alLeft
     BorderOuter = fsNone
     BorderSides = [sdLeft, sdRight, sdBottom]
@@ -47,15 +56,18 @@ object MainForm: TMainForm
     ParentDoubleBuffered = False
     TabOrder = 0
     Color = 3355443
+    ExplicitTop = 46
+    ExplicitHeight = 1194
     object Image1: TImage
       AlignWithMargins = True
       Left = 0
-      Top = 3
-      Width = 249
-      Height = 76
+      Top = 4
+      Width = 311
+      Height = 95
       Margins.Left = 0
+      Margins.Top = 4
       Margins.Right = 0
-      Margins.Bottom = 15
+      Margins.Bottom = 19
       Align = alTop
       Center = True
       Picture.Data = {
@@ -136,18 +148,18 @@ object MainForm: TMainForm
         49454E44AE426082}
       Stretch = True
       Transparent = True
-      ExplicitTop = 0
-      ExplicitWidth = 241
     end
     object pnl11: TRzPanel
       Tag = 11
       AlignWithMargins = True
-      Left = 15
-      Top = 807
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 1009
+      Width = 274
+      Height = 62
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -161,10 +173,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp11: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -172,25 +188,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb11: TLabel
         Tag = 11
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 57
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Help'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -199,14 +214,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 46
-        ExplicitHeight = 30
       end
       object img11: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA793000003CC4944415478DADD9AFB
@@ -246,12 +263,14 @@ object MainForm: TMainForm
     end
     object pnl0: TRzPanel
       AlignWithMargins = True
-      Left = 15
-      Top = 97
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 121
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -265,10 +284,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp0: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -276,24 +299,23 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb0: TLabel
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 132
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Dashboard'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -302,14 +324,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 106
-        ExplicitHeight = 30
       end
       object img0: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA793000004B54944415478DAED997B
@@ -357,13 +381,14 @@ object MainForm: TMainForm
     object pnl10: TRzPanel
       Tag = 10
       AlignWithMargins = True
-      Left = 15
-      Top = 751
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Top = 50
-      Margins.Right = 15
+      Left = 19
+      Top = 939
+      Width = 274
+      Height = 62
+      Margins.Left = 19
+      Margins.Top = 63
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -377,10 +402,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp10: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -388,25 +417,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb10: TLabel
         Tag = 10
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 98
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Log Out'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -415,14 +443,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 80
-        ExplicitHeight = 30
       end
       object img10: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA793000004614944415478DAD59967
@@ -468,12 +498,14 @@ object MainForm: TMainForm
     object pnl9: TRzPanel
       Tag = 9
       AlignWithMargins = True
-      Left = 15
-      Top = 648
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 810
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -487,10 +519,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp9: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -498,25 +534,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb9: TLabel
         Tag = 9
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 64
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Trash'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -525,14 +560,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 51
-        ExplicitHeight = 30
       end
       object img9: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA7930000068C4944415478DACD9A09
@@ -595,12 +632,14 @@ object MainForm: TMainForm
     object pnl8: TRzPanel
       Tag = 8
       AlignWithMargins = True
-      Left = 15
-      Top = 592
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 740
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -614,10 +653,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp8: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -625,25 +668,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb8: TLabel
         Tag = 8
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 99
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Settings'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -652,14 +694,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 80
-        ExplicitHeight = 30
       end
       object img8: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA7930000040B4944415478DAD59A79
@@ -702,12 +746,14 @@ object MainForm: TMainForm
     object pnl7: TRzPanel
       Tag = 7
       AlignWithMargins = True
-      Left = 15
-      Top = 536
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 670
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -721,10 +767,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp7: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -732,25 +782,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb7: TLabel
         Tag = 7
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 157
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Notifications'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -759,14 +808,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 128
-        ExplicitHeight = 30
       end
       object img7: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA7930000033B4944415478DAD5996D
@@ -803,13 +854,14 @@ object MainForm: TMainForm
     object pnl6: TRzPanel
       Tag = 6
       AlignWithMargins = True
-      Left = 15
-      Top = 480
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Top = 50
-      Margins.Right = 15
+      Left = 19
+      Top = 600
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 63
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -823,10 +875,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp6: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -834,25 +890,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb6: TLabel
         Tag = 6
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 110
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'My Store'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -861,14 +916,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 88
-        ExplicitHeight = 30
       end
       object img6: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA793000002EC4944415478DAED985F
@@ -902,12 +959,14 @@ object MainForm: TMainForm
     object pnl5: TRzPanel
       Tag = 5
       AlignWithMargins = True
-      Left = 15
-      Top = 377
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 471
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -921,10 +980,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp5: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -932,25 +995,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb5: TLabel
         Tag = 5
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 131
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Promotion'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -959,14 +1021,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 106
-        ExplicitHeight = 30
       end
       object img5: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA793000004864944415478DAD59A7B
@@ -1013,12 +1077,14 @@ object MainForm: TMainForm
     object pnl4: TRzPanel
       Tag = 4
       AlignWithMargins = True
-      Left = 15
-      Top = 321
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 401
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -1032,10 +1098,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp4: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -1043,25 +1113,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb4: TLabel
         Tag = 4
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 65
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Team'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -1070,14 +1139,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 51
-        ExplicitHeight = 30
       end
       object img4: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA7930000053E4944415478DAED990D
@@ -1130,12 +1201,14 @@ object MainForm: TMainForm
     object pnl3: TRzPanel
       Tag = 3
       AlignWithMargins = True
-      Left = 15
-      Top = 265
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 331
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -1149,10 +1222,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp3: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -1160,25 +1237,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb3: TLabel
         Tag = 3
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 112
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Database'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -1187,14 +1263,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 89
-        ExplicitHeight = 30
       end
       object img3: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA793000005764944415478DACD9A79
@@ -1249,12 +1327,14 @@ object MainForm: TMainForm
     object pnl2: TRzPanel
       Tag = 2
       AlignWithMargins = True
-      Left = 15
-      Top = 209
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 261
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -1268,10 +1348,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp2: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -1279,25 +1363,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb2: TLabel
         Tag = 2
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 94
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Reports'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -1306,14 +1389,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 76
-        ExplicitHeight = 30
       end
       object img2: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           8700000006624B474400FF00FF00FFA0BDA793000002284944415478DAED9A4F
@@ -1341,12 +1426,14 @@ object MainForm: TMainForm
     object pnl1: TRzPanel
       Tag = 1
       AlignWithMargins = True
-      Left = 15
-      Top = 153
-      Width = 219
-      Height = 50
-      Margins.Left = 15
-      Margins.Right = 15
+      Left = 19
+      Top = 191
+      Width = 274
+      Height = 63
+      Margins.Left = 19
+      Margins.Top = 4
+      Margins.Right = 19
+      Margins.Bottom = 4
       Align = alTop
       BorderOuter = fsNone
       BorderHighlight = clAqua
@@ -1360,10 +1447,14 @@ object MainForm: TMainForm
       OnMouseLeave = MLeaveExecute
       object shp1: TEsShape
         AlignWithMargins = True
-        Left = 3
-        Top = 3
-        Width = 213
-        Height = 44
+        Left = 4
+        Top = 4
+        Width = 266
+        Height = 55
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Brush.Color = 3355443
         Brush.StartColor = 3355443
@@ -1371,25 +1462,24 @@ object MainForm: TMainForm
         Brush.Style = HorizontalGradient
         Pen.Color = 3355443
         Shape = RoundRectangle
-        ExplicitLeft = 8
-        ExplicitTop = 14
-        ExplicitWidth = 265
-        ExplicitHeight = 133
+        CornerRadius = 13
       end
       object lb1: TLabel
         Tag = 1
         AlignWithMargins = True
-        Left = 50
+        Left = 63
         Top = 0
-        Width = 166
-        Height = 47
-        Margins.Left = 50
+        Width = 106
+        Height = 36
+        Margins.Left = 63
         Margins.Top = 0
+        Margins.Right = 4
+        Margins.Bottom = 4
         Align = alClient
         Caption = 'Statistics'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clGray
-        Font.Height = -21
+        Font.Height = -26
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -1398,14 +1488,16 @@ object MainForm: TMainForm
         OnClick = MClickExecute
         OnMouseEnter = MEnterExecute
         OnMouseLeave = MLeaveExecute
-        ExplicitWidth = 86
-        ExplicitHeight = 30
       end
       object img1: TEsNinePatchImage
-        Left = 14
-        Top = 11
-        Width = 26
-        Height = 26
+        Left = 18
+        Top = 14
+        Width = 32
+        Height = 32
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Image.Data = {
           89504E470D0A1A0A0000000D49484452000000300000003008060000005702F9
           87000000017352474200AECE1CE90000000467414D410000B18F0BFC61050000
@@ -1453,21 +1545,31 @@ object MainForm: TMainForm
     end
   end
   object Panel1: TPanel
-    Left = 249
-    Top = 30
-    Width = 1235
-    Height = 962
+    Left = 311
+    Top = 37
+    Width = 1544
+    Height = 1203
+    Margins.Left = 4
+    Margins.Top = 4
+    Margins.Right = 4
+    Margins.Bottom = 4
     Align = alClient
     BevelOuter = bvNone
     Color = clWhite
     ParentBackground = False
     TabOrder = 1
     StyleElements = [seFont]
+    ExplicitTop = 46
+    ExplicitHeight = 1194
     object Panel2: TPanel
       Left = 0
       Top = 0
-      Width = 1235
-      Height = 125
+      Width = 1544
+      Height = 156
+      Margins.Left = 4
+      Margins.Top = 4
+      Margins.Right = 4
+      Margins.Bottom = 4
       Align = alTop
       BevelOuter = bvNone
       Color = clWhite
@@ -1475,49 +1577,65 @@ object MainForm: TMainForm
       TabOrder = 0
       StyleElements = [seFont]
       object Label1: TLabel
-        Left = 26
-        Top = 37
-        Width = 189
-        Height = 50
+        Left = 33
+        Top = 46
+        Width = 235
+        Height = 62
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Caption = 'Dashboard'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clDarkslategray
-        Font.Height = -37
+        Font.Height = -46
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
         StyleElements = [seClient, seBorder]
       end
       object Label2: TLabel
-        Left = 853
-        Top = 28
-        Width = 269
-        Height = 32
+        Left = 1066
+        Top = 35
+        Width = 337
+        Height = 40
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Alignment = taCenter
         AutoSize = False
         Caption = 'Ian Barker'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clDarkslategray
-        Font.Height = -24
+        Font.Height = -30
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
         StyleElements = [seClient, seBorder]
       end
       object Shape1: TShape
-        Left = 878
-        Top = 66
-        Width = 219
-        Height = 33
+        Left = 1098
+        Top = 83
+        Width = 273
+        Height = 41
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Brush.Color = clDarkslategray
         Pen.Color = clDarkslategray
         Shape = stRoundRect
       end
       object Image2: TImage
-        Left = 885
-        Top = 70
-        Width = 26
-        Height = 25
+        Left = 1106
+        Top = 88
+        Width = 33
+        Height = 31
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Center = True
         Picture.Data = {
           0954506E67496D61676589504E470D0A1A0A0000000D494844520000001C0000
@@ -1555,16 +1673,20 @@ object MainForm: TMainForm
         Stretch = True
       end
       object Label3: TLabel
-        Left = 928
-        Top = 70
-        Width = 155
-        Height = 21
+        Left = 1160
+        Top = 88
+        Width = 192
+        Height = 28
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Alignment = taCenter
         Caption = 'Developer Advocate'
         Color = clDarkslategray
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clWhite
-        Font.Height = -16
+        Font.Height = -20
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentColor = False
@@ -1574,10 +1696,14 @@ object MainForm: TMainForm
         StyleElements = [seBorder]
       end
       object UserImage: TImage
-        Left = 1120
-        Top = 17
-        Width = 86
-        Height = 86
+        Left = 1400
+        Top = 21
+        Width = 108
+        Height = 108
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Center = True
         Picture.Data = {
           0A544A504547496D616765232E0100FFD8FFE000104A46494600010200000100
@@ -4001,28 +4127,37 @@ object MainForm: TMainForm
         Stretch = True
       end
       object UserShape: TEsShape
-        Left = 1093
-        Top = -8
-        Width = 139
-        Height = 130
+        Left = 1366
+        Top = -10
+        Width = 174
+        Height = 163
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Brush.Style = Clear
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clWindowText
-        Font.Height = -23
+        Font.Height = -29
         Font.Name = 'Segoe UI'
         Font.Style = []
         Padding.Top = 7
         ParentFont = False
         Pen.Color = clWhite
-        Pen.Width = 20
+        Pen.Width = 25
         Shape = Circle
+        CornerRadius = 13
         Sides = []
       end
       object RzPanel6: TRzPanel
-        Left = 396
-        Top = 49
-        Width = 288
-        Height = 32
+        Left = 495
+        Top = 61
+        Width = 360
+        Height = 40
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         BorderOuter = fsFlat
         BorderColor = clRed
         BorderHighlight = clNone
@@ -4035,8 +4170,12 @@ object MainForm: TMainForm
         object Image3: TImage
           Left = 1
           Top = 1
-          Width = 32
-          Height = 30
+          Width = 40
+          Height = 38
+          Margins.Left = 4
+          Margins.Top = 4
+          Margins.Right = 4
+          Margins.Bottom = 4
           Align = alLeft
           Center = True
           Picture.Data = {
@@ -4071,18 +4210,20 @@ object MainForm: TMainForm
         end
         object Edit1: TEdit
           AlignWithMargins = True
-          Left = 36
+          Left = 45
           Top = 1
-          Width = 248
-          Height = 30
+          Width = 310
+          Height = 38
+          Margins.Left = 4
           Margins.Top = 0
+          Margins.Right = 4
           Margins.Bottom = 0
           Align = alClient
           BorderStyle = bsNone
           Color = clWhite
           Font.Charset = DEFAULT_CHARSET
           Font.Color = 11254670
-          Font.Height = -21
+          Font.Height = -26
           Font.Name = 'Segoe UI'
           Font.Style = []
           ParentFont = False
@@ -4094,26 +4235,31 @@ object MainForm: TMainForm
     end
     object DashPanel: TPanel
       Left = 0
-      Top = 125
-      Width = 1235
-      Height = 837
+      Top = 156
+      Width = 1544
+      Height = 1047
+      Margins.Left = 4
+      Margins.Top = 4
+      Margins.Right = 4
+      Margins.Bottom = 4
       Align = alClient
       BevelOuter = bvNone
       TabOrder = 1
+      ExplicitHeight = 1038
       object Label17: TLabel
         AlignWithMargins = True
-        Left = 15
-        Top = 470
-        Width = 199
-        Height = 40
-        Margins.Left = 15
+        Left = 19
+        Top = 588
+        Width = 244
+        Height = 48
+        Margins.Left = 19
         Margins.Top = 0
         Margins.Right = 0
         Margins.Bottom = 0
         Caption = 'Client Analysis'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clDarkslategray
-        Font.Height = -29
+        Font.Height = -36
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -4121,10 +4267,14 @@ object MainForm: TMainForm
         StyleElements = [seClient, seBorder]
       end
       object Image6: TImage
-        Left = 413
-        Top = 522
-        Width = 316
-        Height = 170
+        Left = 516
+        Top = 653
+        Width = 395
+        Height = 212
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         Center = True
         Picture.Data = {
           0954506E67496D61676589504E470D0A1A0A0000000D49484452000001ED0000
@@ -5546,19 +5696,19 @@ object MainForm: TMainForm
       object lb13: TLabel
         Tag = 13
         AlignWithMargins = True
-        Left = 653
-        Top = 483
-        Width = 76
-        Height = 21
+        Left = 816
+        Top = 604
+        Width = 95
+        Height = 28
         Cursor = crHandPoint
-        Margins.Left = 15
+        Margins.Left = 19
         Margins.Top = 0
         Margins.Right = 0
         Margins.Bottom = 0
         Caption = 'Read More'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clDarkslategray
-        Font.Height = -16
+        Font.Height = -20
         Font.Name = 'Segoe UI'
         Font.Style = []
         ParentFont = False
@@ -5568,18 +5718,18 @@ object MainForm: TMainForm
       end
       object Label13: TLabel
         AlignWithMargins = True
-        Left = 15
-        Top = 3
-        Width = 265
-        Height = 40
-        Margins.Left = 15
+        Left = 19
+        Top = 4
+        Width = 324
+        Height = 48
+        Margins.Left = 19
         Margins.Top = 0
         Margins.Right = 0
         Margins.Bottom = 0
         Caption = 'Bestselling Product'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clDarkslategray
-        Font.Height = -29
+        Font.Height = -36
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         ParentFont = False
@@ -5588,18 +5738,18 @@ object MainForm: TMainForm
       end
       object Label16: TLabel
         AlignWithMargins = True
-        Left = 505
-        Top = 15
-        Width = 50
-        Height = 21
-        Margins.Left = 15
+        Left = 631
+        Top = 19
+        Width = 64
+        Height = 28
+        Margins.Left = 19
         Margins.Top = 0
         Margins.Right = 0
         Margins.Bottom = 0
         Caption = 'Sort by'
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clDarkslategray
-        Font.Height = -16
+        Font.Height = -20
         Font.Name = 'Segoe UI'
         Font.Style = []
         ParentFont = False
@@ -5608,12 +5758,14 @@ object MainForm: TMainForm
       end
       object EarningsPanel: TRzPanel
         AlignWithMargins = True
-        Left = 774
-        Top = 3
-        Width = 451
-        Height = 734
-        Margins.Right = 10
-        Margins.Bottom = 100
+        Left = 968
+        Top = 4
+        Width = 563
+        Height = 918
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 13
+        Margins.Bottom = 125
         Align = alRight
         BorderOuter = fsNone
         BorderSides = []
@@ -5621,20 +5773,22 @@ object MainForm: TMainForm
         StyleElements = []
         TabOrder = 0
         Color = 16316664
+        ExplicitLeft = 662
+        ExplicitHeight = 909
         object Label14: TLabel
           AlignWithMargins = True
-          Left = 22
-          Top = 6
-          Width = 256
-          Height = 40
-          Margins.Left = 15
+          Left = 28
+          Top = 8
+          Width = 313
+          Height = 48
+          Margins.Left = 19
           Margins.Top = 0
           Margins.Right = 0
           Margins.Bottom = 0
           Caption = 'Earnings Overview'
           Font.Charset = DEFAULT_CHARSET
           Font.Color = clDarkslategray
-          Font.Height = -29
+          Font.Height = -36
           Font.Name = 'Segoe UI'
           Font.Style = [fsBold]
           ParentFont = False
@@ -5644,19 +5798,19 @@ object MainForm: TMainForm
         object lb12: TLabel
           Tag = 12
           AlignWithMargins = True
-          Left = 357
-          Top = 17
-          Width = 76
-          Height = 21
+          Left = 446
+          Top = 21
+          Width = 95
+          Height = 28
           Cursor = crHandPoint
-          Margins.Left = 15
+          Margins.Left = 19
           Margins.Top = 0
           Margins.Right = 0
           Margins.Bottom = 0
           Caption = 'See Details'
           Font.Charset = DEFAULT_CHARSET
           Font.Color = clDarkslategray
-          Font.Height = -16
+          Font.Height = -20
           Font.Name = 'Segoe UI'
           Font.Style = []
           ParentFont = False
@@ -5665,10 +5819,14 @@ object MainForm: TMainForm
           OnClick = MClickExecute
         end
         object RzPanel2: TRzPanel
-          Left = 37
-          Top = 68
-          Width = 379
-          Height = 201
+          Left = 46
+          Top = 85
+          Width = 474
+          Height = 251
+          Margins.Left = 4
+          Margins.Top = 4
+          Margins.Right = 4
+          Margins.Bottom = 4
           BorderOuter = fsNone
           BorderHighlight = clWhite
           BorderShadow = 13290186
@@ -5679,8 +5837,12 @@ object MainForm: TMainForm
           object EsShape1: TEsShape
             Left = 0
             Top = 0
-            Width = 379
-            Height = 201
+            Width = 474
+            Height = 251
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alClient
             Brush.Color = 3355443
             Brush.StartColor = 4016682
@@ -5688,18 +5850,22 @@ object MainForm: TMainForm
             Brush.Style = HorizontalGradient
             Pen.Color = 3355443
             Shape = RoundRectangle
-            ExplicitTop = -6
+            CornerRadius = 13
           end
           object RzGroupBox2: TRzGroupBox
-            Left = 16
-            Top = 14
-            Width = 369
-            Height = 177
+            Left = 20
+            Top = 18
+            Width = 461
+            Height = 221
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             BorderColor = clNone
             Caption = 'Total Earnings'
             CaptionFont.Charset = DEFAULT_CHARSET
             CaptionFont.Color = clWhite
-            CaptionFont.Height = -19
+            CaptionFont.Height = -24
             CaptionFont.Name = 'Segoe UI'
             CaptionFont.Style = [fsBold]
             Checked = False
@@ -5708,7 +5874,7 @@ object MainForm: TMainForm
             FlatColorAdjustment = 0
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clWhite
-            Font.Height = -21
+            Font.Height = -26
             Font.Name = 'Segoe UI'
             Font.Style = []
             GradientColorStyle = gcsCustom
@@ -5719,70 +5885,82 @@ object MainForm: TMainForm
             TabOrder = 0
             Transparent = True
             object Label8: TLabel
-              Left = 2
-              Top = 32
-              Width = 365
-              Height = 50
+              Left = 3
+              Top = 40
+              Width = 181
+              Height = 62
+              Margins.Left = 4
+              Margins.Top = 4
+              Margins.Right = 4
+              Margins.Bottom = 4
               Align = alTop
               Caption = '$ 277.94'
               Font.Charset = DEFAULT_CHARSET
               Font.Color = clWhite
-              Font.Height = -37
+              Font.Height = -46
               Font.Name = 'Segoe UI'
               Font.Style = [fsBold]
               ParentFont = False
               StyleElements = [seClient, seBorder]
-              ExplicitWidth = 146
             end
             object Label9: TLabel
-              Left = 2
-              Top = 82
-              Width = 365
-              Height = 30
+              Left = 3
+              Top = 103
+              Width = 350
+              Height = 36
+              Margins.Left = 4
+              Margins.Top = 4
+              Margins.Right = 4
+              Margins.Bottom = 4
               Align = alTop
               Caption = #9654' From All Product Categories'
               Font.Charset = DEFAULT_CHARSET
               Font.Color = clWhite
-              Font.Height = -21
+              Font.Height = -26
               Font.Name = 'Segoe UI'
               Font.Style = []
               ParentFont = False
               StyleElements = [seClient, seBorder]
-              ExplicitWidth = 283
             end
             object Label10: TLabel
               AlignWithMargins = True
-              Left = 5
-              Top = 119
-              Width = 359
-              Height = 42
-              Margins.Top = 7
+              Left = 6
+              Top = 149
+              Width = 400
+              Height = 56
+              Margins.Left = 4
+              Margins.Top = 9
+              Margins.Right = 4
+              Margins.Bottom = 4
               Align = alTop
               Caption = 
                 'The total earnings amount to $50,000 from all product categories' +
                 ' sold this month'
               Font.Charset = DEFAULT_CHARSET
               Font.Color = clWhite
-              Font.Height = -16
+              Font.Height = -20
               Font.Name = 'Segoe UI'
               Font.Style = []
               ParentFont = False
               WordWrap = True
               StyleElements = [seClient, seBorder]
-              ExplicitWidth = 323
             end
           end
         end
         object RzGroupBox1: TRzGroupBox
-          Left = 68
-          Top = 308
-          Width = 315
-          Height = 165
+          Left = 85
+          Top = 385
+          Width = 394
+          Height = 206
+          Margins.Left = 4
+          Margins.Top = 4
+          Margins.Right = 4
+          Margins.Bottom = 4
           BorderColor = clNone
           Caption = 'Earnings of Fashion Items'
           CaptionFont.Charset = DEFAULT_CHARSET
           CaptionFont.Color = clWindowText
-          CaptionFont.Height = -19
+          CaptionFont.Height = -24
           CaptionFont.Name = 'Segoe UI'
           CaptionFont.Style = [fsBold]
           Checked = False
@@ -5791,7 +5969,7 @@ object MainForm: TMainForm
           FlatColorAdjustment = 0
           Font.Charset = DEFAULT_CHARSET
           Font.Color = clWindowText
-          Font.Height = -21
+          Font.Height = -26
           Font.Name = 'Segoe UI'
           Font.Style = []
           GradientColorStyle = gcsCustom
@@ -5802,70 +5980,80 @@ object MainForm: TMainForm
           TabOrder = 1
           Transparent = True
           object Label6: TLabel
-            Left = 2
-            Top = 32
-            Width = 311
-            Height = 59
+            Left = 3
+            Top = 40
+            Width = 247
+            Height = 72
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alTop
             Caption = '$ 277,940'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clDarkslategray
-            Font.Height = -43
+            Font.Height = -54
             Font.Name = 'Segoe UI'
             Font.Style = [fsBold]
             ParentFont = False
             StyleElements = [seClient, seBorder]
-            ExplicitWidth = 199
           end
           object Label7: TLabel
-            Left = 2
-            Top = 91
-            Width = 311
-            Height = 30
+            Left = 10
+            Top = 114
+            Width = 381
+            Height = 36
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alTop
             Alignment = taRightJustify
             Caption = #9654' From Clothing and Accessories'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clDarkslategray
-            Font.Height = -21
+            Font.Height = -26
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             StyleElements = [seClient, seBorder]
-            ExplicitLeft = 4
-            ExplicitWidth = 309
           end
           object Label19: TLabel
             AlignWithMargins = True
-            Left = 32
-            Top = 139
-            Width = 278
-            Height = 21
-            Margins.Left = 30
-            Margins.Top = 7
+            Left = 40
+            Top = 174
+            Width = 224
+            Height = 56
+            Margins.Left = 38
+            Margins.Top = 9
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alBottom
             Caption = 'Reflecting solid customer demand.'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = 4227200
-            Font.Height = -16
+            Font.Height = -20
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             WordWrap = True
             StyleElements = [seClient, seBorder]
-            ExplicitWidth = 239
           end
         end
         object RzGroupBox3: TRzGroupBox
-          Left = 68
-          Top = 519
-          Width = 315
-          Height = 165
+          Left = 85
+          Top = 649
+          Width = 394
+          Height = 206
+          Margins.Left = 4
+          Margins.Top = 4
+          Margins.Right = 4
+          Margins.Bottom = 4
           BorderColor = clNone
           Caption = 'Earnings of Beauty Products'
           CaptionFont.Charset = DEFAULT_CHARSET
           CaptionFont.Color = 4227200
-          CaptionFont.Height = -19
+          CaptionFont.Height = -24
           CaptionFont.Name = 'Segoe UI'
           CaptionFont.Style = [fsBold]
           Checked = False
@@ -5874,7 +6062,7 @@ object MainForm: TMainForm
           FlatColorAdjustment = 0
           Font.Charset = DEFAULT_CHARSET
           Font.Color = clWindowText
-          Font.Height = -21
+          Font.Height = -26
           Font.Name = 'Segoe UI'
           Font.Style = []
           GradientColorStyle = gcsCustom
@@ -5885,71 +6073,82 @@ object MainForm: TMainForm
           TabOrder = 2
           Transparent = True
           object Label11: TLabel
-            Left = 2
-            Top = 32
-            Width = 311
-            Height = 59
+            Left = 3
+            Top = 40
+            Width = 232
+            Height = 72
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alTop
             Caption = '$291,604'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clDarkslategray
-            Font.Height = -43
+            Font.Height = -54
             Font.Name = 'Segoe UI'
             Font.Style = [fsBold]
             ParentFont = False
             StyleElements = [seClient, seBorder]
-            ExplicitWidth = 187
           end
           object Label12: TLabel
-            Left = 2
-            Top = 91
-            Width = 311
-            Height = 30
+            Left = 3
+            Top = 114
+            Width = 364
+            Height = 36
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alTop
             Caption = #9654' From Cosmetics and Skincare'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clDarkslategray
-            Font.Height = -21
+            Font.Height = -26
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             StyleElements = [seClient, seBorder]
-            ExplicitWidth = 295
           end
           object Label20: TLabel
             AlignWithMargins = True
-            Left = 32
-            Top = 139
-            Width = 278
-            Height = 21
-            Margins.Left = 30
-            Margins.Top = 7
+            Left = 40
+            Top = 174
+            Width = 283
+            Height = 56
+            Margins.Left = 38
+            Margins.Top = 9
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alBottom
             Caption = 'Proving the value of quality and care'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = 4227200
-            Font.Height = -16
+            Font.Height = -20
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             WordWrap = True
             StyleElements = [seClient, seBorder]
-            ExplicitWidth = 253
           end
         end
       end
       object RzComboBox1: TRzComboBox
-        Left = 560
-        Top = 12
-        Width = 145
+        Left = 700
+        Top = 15
+        Width = 181
         Height = 29
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         AllowEdit = False
         Style = csDropDownList
         Color = clWhite
         Ctl3D = True
         Font.Charset = DEFAULT_CHARSET
         Font.Color = clDarkslategray
-        Font.Height = -16
+        Font.Height = -20
         Font.Name = 'Segoe UI'
         Font.Style = [fsBold]
         FrameColor = clNone
@@ -5970,17 +6169,25 @@ object MainForm: TMainForm
         ItemIndex = 0
       end
       object BestSellingPanel: TPanel
-        Left = 6
-        Top = 46
-        Width = 723
-        Height = 402
+        Left = 8
+        Top = 58
+        Width = 903
+        Height = 502
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         BevelOuter = bvNone
         TabOrder = 2
         object BestsellingProductImage: TImage
           Left = 0
           Top = 0
-          Width = 723
-          Height = 402
+          Width = 904
+          Height = 503
+          Margins.Left = 4
+          Margins.Top = 4
+          Margins.Right = 4
+          Margins.Bottom = 4
           Align = alClient
           Center = True
           Proportional = True
@@ -5988,124 +6195,145 @@ object MainForm: TMainForm
         end
         object BestSellingLegend: TPanel
           Left = 0
-          Top = 377
-          Width = 723
-          Height = 25
+          Top = 471
+          Width = 904
+          Height = 32
+          Margins.Left = 4
+          Margins.Top = 4
+          Margins.Right = 4
+          Margins.Bottom = 4
           BevelOuter = bvNone
           TabOrder = 0
           object BSDot3: TShape
             AlignWithMargins = True
-            Left = 360
-            Top = 5
-            Width = 22
-            Height = 15
-            Margins.Left = 15
-            Margins.Top = 5
-            Margins.Bottom = 5
+            Left = 450
+            Top = 6
+            Width = 28
+            Height = 19
+            Margins.Left = 19
+            Margins.Top = 6
+            Margins.Right = 4
+            Margins.Bottom = 6
             Align = alLeft
             Brush.Color = clRed
             Pen.Style = psClear
             Shape = stCircle
-            ExplicitLeft = 3
           end
           object BSLabel3: TLabel
             AlignWithMargins = True
-            Left = 388
-            Top = 3
-            Width = 47
-            Height = 19
+            Left = 485
+            Top = 4
+            Width = 61
+            Height = 20
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alLeft
             Caption = 'BSLabel3'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clBlack
-            Font.Height = -12
+            Font.Height = -15
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             Layout = tlCenter
             StyleElements = [seClient, seBorder]
-            ExplicitHeight = 15
           end
           object BSDot1: TShape
             AlignWithMargins = True
-            Left = 200
-            Top = 5
-            Width = 22
-            Height = 15
-            Margins.Left = 200
-            Margins.Top = 5
-            Margins.Bottom = 5
+            Left = 250
+            Top = 6
+            Width = 28
+            Height = 19
+            Margins.Left = 250
+            Margins.Top = 6
+            Margins.Right = 4
+            Margins.Bottom = 6
             Align = alLeft
             Brush.Color = clRed
             Pen.Style = psClear
             Shape = stCircle
-            ExplicitLeft = 3
           end
           object BSLabel1: TLabel
             AlignWithMargins = True
-            Left = 228
-            Top = 3
-            Width = 34
-            Height = 19
+            Left = 285
+            Top = 4
+            Width = 44
+            Height = 20
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alLeft
             Caption = 'Label4'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clBlack
-            Font.Height = -12
+            Font.Height = -15
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             Layout = tlCenter
             StyleElements = [seClient, seBorder]
-            ExplicitHeight = 15
           end
           object BSDot2: TShape
             AlignWithMargins = True
-            Left = 280
-            Top = 5
-            Width = 22
-            Height = 15
-            Margins.Left = 15
-            Margins.Top = 5
-            Margins.Bottom = 5
+            Left = 350
+            Top = 6
+            Width = 28
+            Height = 19
+            Margins.Left = 19
+            Margins.Top = 6
+            Margins.Right = 4
+            Margins.Bottom = 6
             Align = alLeft
             Brush.Color = clRed
             Pen.Style = psClear
             Shape = stCircle
-            ExplicitLeft = 3
           end
           object BSLabel2: TLabel
             AlignWithMargins = True
-            Left = 308
-            Top = 3
-            Width = 34
-            Height = 19
+            Left = 385
+            Top = 4
+            Width = 44
+            Height = 20
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alLeft
             Caption = 'Label4'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clBlack
-            Font.Height = -12
+            Font.Height = -15
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             Layout = tlCenter
             StyleElements = [seClient, seBorder]
-            ExplicitHeight = 15
           end
         end
       end
       object ClientAnalysisPanel: TPanel
-        Left = 20
-        Top = 527
-        Width = 335
-        Height = 162
+        Left = 25
+        Top = 659
+        Width = 419
+        Height = 202
+        Margins.Left = 4
+        Margins.Top = 4
+        Margins.Right = 4
+        Margins.Bottom = 4
         BevelOuter = bvNone
         TabOrder = 3
         object ClientAnalysisImage: TImage
           Left = 0
           Top = 0
-          Width = 335
-          Height = 162
+          Width = 419
+          Height = 203
+          Margins.Left = 4
+          Margins.Top = 4
+          Margins.Right = 4
+          Margins.Bottom = 4
           Align = alClient
           Center = True
           Proportional = True
@@ -6113,78 +6341,86 @@ object MainForm: TMainForm
         end
         object ClientAnalysisLegend: TPanel
           Left = 0
-          Top = 137
-          Width = 335
-          Height = 25
+          Top = 171
+          Width = 419
+          Height = 32
+          Margins.Left = 4
+          Margins.Top = 4
+          Margins.Right = 4
+          Margins.Bottom = 4
           BevelOuter = bvNone
           TabOrder = 0
           object CADot1: TShape
             AlignWithMargins = True
-            Left = 50
-            Top = 5
-            Width = 22
-            Height = 15
-            Margins.Left = 50
-            Margins.Top = 5
-            Margins.Bottom = 5
+            Left = 63
+            Top = 6
+            Width = 27
+            Height = 19
+            Margins.Left = 63
+            Margins.Top = 6
+            Margins.Right = 4
+            Margins.Bottom = 6
             Align = alLeft
             Brush.Color = clRed
             Pen.Style = psClear
             Shape = stCircle
-            ExplicitLeft = 11
-            ExplicitTop = 10
           end
           object CALabel1: TLabel
             AlignWithMargins = True
-            Left = 78
-            Top = 3
-            Width = 50
-            Height = 19
+            Left = 98
+            Top = 4
+            Width = 63
+            Height = 20
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alLeft
             Caption = 'CALabel1'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clBlack
-            Font.Height = -12
+            Font.Height = -15
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             Layout = tlCenter
             StyleElements = [seClient, seBorder]
-            ExplicitHeight = 15
           end
           object CADot2: TShape
             AlignWithMargins = True
-            Left = 146
-            Top = 5
-            Width = 22
-            Height = 15
-            Margins.Left = 15
-            Margins.Top = 5
-            Margins.Bottom = 5
+            Left = 183
+            Top = 6
+            Width = 27
+            Height = 19
+            Margins.Left = 19
+            Margins.Top = 6
+            Margins.Right = 4
+            Margins.Bottom = 6
             Align = alLeft
             Brush.Color = clRed
             Pen.Style = psClear
             Shape = stCircle
-            ExplicitLeft = 91
-            ExplicitTop = 10
           end
           object CALabel2: TLabel
             AlignWithMargins = True
-            Left = 174
-            Top = 3
-            Width = 34
-            Height = 19
+            Left = 218
+            Top = 4
+            Width = 44
+            Height = 20
+            Margins.Left = 4
+            Margins.Top = 4
+            Margins.Right = 4
+            Margins.Bottom = 4
             Align = alLeft
             Caption = 'Label4'
             Font.Charset = DEFAULT_CHARSET
             Font.Color = clBlack
-            Font.Height = -12
+            Font.Height = -15
             Font.Name = 'Segoe UI'
             Font.Style = []
             ParentFont = False
             Layout = tlCenter
             StyleElements = [seClient, seBorder]
-            ExplicitHeight = 15
           end
         end
       end
@@ -6193,9 +6429,9 @@ object MainForm: TMainForm
   object TitleBarPanel1: TTitleBarPanel
     Left = 0
     Top = 0
-    Width = 1484
-    Height = 30
-    Margins.Left = 241
+    Width = 1855
+    Height = 37
+    Margins.Left = 301
     Margins.Top = 0
     Margins.Right = 0
     Margins.Bottom = 0
@@ -6203,8 +6439,12 @@ object MainForm: TMainForm
     object RzPanel5: TRzPanel
       Left = 0
       Top = 0
-      Width = 249
-      Height = 30
+      Width = 311
+      Height = 38
+      Margins.Left = 4
+      Margins.Top = 4
+      Margins.Right = 4
+      Margins.Bottom = 4
       Align = alLeft
       BorderOuter = fsNone
       BorderSides = []

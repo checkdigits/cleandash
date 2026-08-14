@@ -51,3 +51,4 @@ Win32
 Win64
 cleandashgroup.groupproj.local
 cleandashserver.dsv
+*.o
