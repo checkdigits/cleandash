@@ -106,7 +106,6 @@ type
     Label11: TLabel;
     Label12: TLabel;
     Label20: TLabel;
-    Label13: TLabel;
     Label16: TLabel;
     RzComboBox1: TRzComboBox;
     BestsellingProductImage: TImage;
@@ -124,6 +123,7 @@ type
     BSLabel1: TLabel;
     BSDot2: TShape;
     BSLabel2: TLabel;
+    Label4: TLabel;
     procedure MEnterExecute(Sender: TObject);
     procedure MLeaveExecute(Sender: TObject);
     procedure MClickExecute(Sender: TObject);
@@ -290,6 +290,7 @@ begin
   try
     if TControl(Sender).Tag < 12 then
       FCurrentTab := TControl(Sender).Tag;
+
     UpdateActiveTab;
     ShowMessageUser(TLabel(MainForm.FindComponent('lb' + TControl(Sender).Tag.ToString)).Caption + ' clicked');
   except
