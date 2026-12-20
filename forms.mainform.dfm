@@ -4039,7 +4039,6 @@ object MainForm: TMainForm
           TabOrder = 0
           TextHint = 'Search here'
           StyleElements = [seFont, seBorder]
-          ExplicitWidth = 229
         end
       end
     end
@@ -5797,7 +5796,6 @@ object MainForm: TMainForm
             ParentFont = False
             WordWrap = True
             StyleElements = [seClient, seBorder]
-            ExplicitTop = 118
             ExplicitWidth = 239
           end
         end
@@ -5879,7 +5877,6 @@ object MainForm: TMainForm
             ParentFont = False
             WordWrap = True
             StyleElements = [seClient, seBorder]
-            ExplicitTop = 118
             ExplicitWidth = 253
           end
         end

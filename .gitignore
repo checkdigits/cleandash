@@ -52,3 +52,11 @@ Win64
 cleandashgroup.groupproj.local
 cleandashserver.dsv
 *.o
+*.o
+/.agents
+AGENTS.md
+Project1.dsv
+/WinARM64EC
+Project1.dproj.local
+cleandash.dproj.local
+cleandash.dsv

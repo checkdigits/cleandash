@@ -20,13 +20,13 @@ EditViewName=D:\embt\src\cleandash\modules.graphtypes.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXG1vZHVsZXMuZ3JhcGhwcm9kdWNlci5wYXM=]
 Module=D:\embt\src\cleandash\modules.graphproducer.pas
-CursorX=1
-CursorY=89
-TopLine=85
+CursorX=54
+CursorY=14
+TopLine=1
 LeftCol=1
 Elisions=
 Bookmarks={0,114,1}{1,11,1}{9,177,1}
-EditViewName=
+EditViewName=D:\embt\src\cleandash\modules.graphproducer.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXG1vZHVsZXMubGluZWdyYXBoLnBhcw==]
 Module=D:\embt\src\cleandash\modules.linegraph.pas
@@ -50,9 +50,9 @@ EditViewName=D:\embt\src\cleandash\modules.clientanalysis.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGZvcm1zLm1haW5mb3JtLnBhcw==]
 Module=D:\embt\src\cleandash\forms.mainform.pas
-CursorX=17
-CursorY=23
-TopLine=13
+CursorX=90
+CursorY=11
+TopLine=1
 LeftCol=1
 Elisions=
 Bookmarks={0,225,15}
@@ -80,8 +80,8 @@ EditViewName=D:\embt\src\cleandash\modules.graphdataprovider.pas
 
 [ClosedView_RDpcZW1idFxzcmNcY2xlYW5kYXNoXGNsZWFuZGFzaC5kcHI=]
 Module=D:\embt\src\cleandash\cleandash.dpr
-CursorX=1
-CursorY=21
+CursorX=25
+CursorY=20
 TopLine=11
 LeftCol=1
 Elisions=
@@ -147,7 +147,6 @@ LeftCol=1
 Elisions={{1775,4},{1793,15},{'TScrollWindow'}}
 Bookmarks=
 EditViewName=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\VCL\Vcl.StdCtrls.pas
-
 [ClosedView_YzpccHJvZ3JhbSBmaWxlcyAoeDg2KVxlbWJhcmNhZGVyb1xzdHVkaW9cMzcuMFxTT1VSQ0VcVkNM
 XFZjbC5TdGRDdHJscy5wYXM=]
 Module=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\VCL\Vcl.StdCtrls.pas
@@ -158,4 +157,55 @@ LeftCol=1
 Elisions={{1775,4},{1793,15},{'TScrollWindow'}}
 Bookmarks=
 EditViewName=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\VCL\Vcl.StdCtrls.pas
+[ClosedView_YzpccHJvZ3JhbSBmaWxlcyAoeDg2KVxlbWJhcmNhZGVyb1xzdHVkaW9cMzcuMFxTT1VSQ0VcUlRM
+XFNZU1xTeXN0ZW0uU3lzVXRpbHMucGFz]
+Module=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.SysUtils.pas
+CursorX=1
+CursorY=5246
+TopLine=5233
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=
+[ClosedView_YzpccHJvZ3JhbSBmaWxlcyAoeDg2KVxlbWJhcmNhZGVyb1xzdHVkaW9cMzcuMFxTT1VSQ0VcUlRM
+XFNZU1xTeXN0ZW0uU3lzVXRpbHMucGFz]
+Module=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.SysUtils.pas
+CursorX=21
+CursorY=11052
+TopLine=11032
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.SysUtils.pas
+[ClosedView_YzpccHJvZ3JhbSBmaWxlcyAoeDg2KVxlbWJhcmNhZGVyb1xzdHVkaW9cMzcuMFxTT1VSQ0VcUlRM
+XFNZU1xTeXN0ZW0uU3lzVXRpbHMucGFz]
+Module=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.SysUtils.pas
+CursorX=21
+CursorY=11052
+TopLine=11032
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=c:\program files (x86)\embarcadero\studio\37.0\SOURCE\RTL\SYS\System.SysUtils.pas
+[ClosedView_YzpccHJvZ3JhbSBmaWxlcyAoeDg2KVxlbWJhcmNhZGVyb1xzdHVkaW9cMzcuMFxzb3VyY2VccnRs
+XGNvbW1vblxTeXN0ZW0uSU9VdGlscy5wYXM=]
+Module=c:\program files (x86)\embarcadero\studio\37.0\source\rtl\common\System.IOUtils.pas
+CursorX=22
+CursorY=5417
+TopLine=5415
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=c:\program files (x86)\embarcadero\studio\37.0\source\rtl\common\System.IOUtils.pas
+
+[ClosedView_YzpccHJvZ3JhbSBmaWxlcyAoeDg2KVxlbWJhcmNhZGVyb1xzdHVkaW9cMzcuMFxzb3VyY2VccnRs
+XGNvbW1vblxTeXN0ZW0uSU9VdGlscy5wYXM=]
+Module=c:\program files (x86)\embarcadero\studio\37.0\source\rtl\common\System.IOUtils.pas
+CursorX=22
+CursorY=5417
+TopLine=5415
+LeftCol=1
+Elisions=
+Bookmarks=
+EditViewName=c:\program files (x86)\embarcadero\studio\37.0\source\rtl\common\System.IOUtils.pas
 

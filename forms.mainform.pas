@@ -8,7 +8,7 @@ uses
   VCLTee.TeeEdiGrad, Vcl.Imaging.pngimage, Vcl.ExtCtrls, ES.NinePatch,
   Vcl.TitleBarCtrls, RzPanel, Vcl.Imaging.jpeg, ES.BaseControls, ES.Shapes,
   RzCmboBx, VCLTee.TeEngine, VCLTee.Series, VCLTee.TeeProcs, VCLTee.Chart,
-  System.Actions, Vcl.ActnList, modules.graphproducer, helpers.imagehandler;
+  System.Actions, Vcl.ActnList, modules.graphproducer, helpers.imagehandler, System.IOUtils;
 
 type
   TOfFOnValue = (IsOff, IsOn);
